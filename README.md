@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**9** solved · 9 problems · 0 labs · 0 math · 0 intuition
+**10** solved · 10 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Adam Optimizer](https://www.deep-ml.com/problems/87) | medium | 2026-12-10 | [solution](problems/0087-adam-optimizer) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-10 | [solution](problems/0151-dropout-layer) |
 | [Implement Masked Self-Attention](https://www.deep-ml.com/problems/107) | medium | 2026-12-10 | [solution](problems/0107-implement-masked-self-attention) |
+| [Implement RMSProp Optimizer](https://www.deep-ml.com/problems/200) | medium | 2026-12-10 | [solution](problems/0200-implement-rmsprop-optimizer) |
 | [Implementing Basic Autograd Operations](https://www.deep-ml.com/problems/26) | medium | 2026-12-10 | [solution](problems/0026-implementing-basic-autograd-operations) |
 | [Implement Multi-Head Attention](https://www.deep-ml.com/problems/94) | hard | 2026-12-09 | [solution](problems/0094-implement-multi-head-attention) |
 
