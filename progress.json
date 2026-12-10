@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:01:41.638Z",
+  "generated_at": "2026-12-10T06:30:20.337Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-10T06:01:40.924Z",
       "language": "python",
       "lines": 24
+    },
+    "problem:106": {
+      "kind": "problem",
+      "id": "106",
+      "title": "Train Logistic Regression with Gradient Descent",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/106",
+      "path": "problems/0106-train-logistic-regression-with-gradient-descent",
+      "first_solved_at": "2026-12-10T06:30:18.789Z",
+      "last_pushed_at": "2026-12-10T06:30:18.789Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
