@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:41:24.997Z",
+  "generated_at": "2026-12-10T07:02:41.219Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -143,6 +143,19 @@
       "last_pushed_at": "2026-12-10T06:41:24.399Z",
       "language": "python",
       "lines": 41
+    },
+    "problem:378": {
+      "kind": "problem",
+      "id": "378",
+      "title": "Temperature Sampling",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/378",
+      "path": "problems/0378-temperature-sampling",
+      "first_solved_at": "2026-12-10T07:02:40.449Z",
+      "last_pushed_at": "2026-12-10T07:02:40.449Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
