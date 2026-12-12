@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:02:04.204Z",
+  "generated_at": "2026-12-12T19:20:45.619Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -312,6 +312,19 @@
       "last_pushed_at": "2026-12-12T18:02:02.717Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1075": {
+      "kind": "problem",
+      "id": "1075",
+      "title": "Backpropagation Through a Scalar Chain Network",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1075",
+      "path": "problems/1075-backpropagation-through-a-scalar-chain-network",
+      "first_solved_at": "2026-12-12T19:20:44.991Z",
+      "last_pushed_at": "2026-12-12T19:20:44.991Z",
+      "language": "python",
+      "lines": 95
     }
   }
 }
