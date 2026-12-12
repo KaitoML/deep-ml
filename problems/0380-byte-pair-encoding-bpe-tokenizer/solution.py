@@ -13,8 +13,7 @@ def byte_pair_encoding(corpus: dict, num_merges: int) -> list:
     """
     merges = []
 
-    count_merges = 0
-    while count_merges < num_merges:
+    for i in range(num_merges):
         pair_frequencies = {}
 
         for chunk, count in corpus.items():
@@ -29,23 +28,22 @@ def byte_pair_encoding(corpus: dict, num_merges: int) -> list:
         for chunk, count in corpus.items():
             new_chunk = []
             seq = chunk.split()
-            i = 0
-            while i < len(seq):
-                if i+1 >= len(seq):
-                    new_chunk.append(seq[i])
+            j = 0
+            while j < len(seq):
+                if j + 1 >= len(seq):
+                    new_chunk.append(seq[j])
                     break
 
-                if (seq[i], seq[i+1]) == most_frequent:
-                    new_chunk.append(f'{seq[i]}{seq[i+1]}')
-                    i += 2
+                if (seq[j], seq[j+1]) == most_frequent:
+                    new_chunk.append(f'{seq[j]}{seq[j+1]}')
+                    j += 2
                 else:
-                    new_chunk.append(seq[i])
-                    i += 1
+                    new_chunk.append(seq[j])
+                    j += 1
 
             new_key = " ".join(new_chunk)
             new_corpus[new_key] = count
 
         corpus = new_corpus
-        count_merges += 1
 
     return merges
