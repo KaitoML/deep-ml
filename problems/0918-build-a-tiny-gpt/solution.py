@@ -11,12 +11,13 @@ class TinyGPT(nn.Module):
             nn.TransformerEncoderLayer(
                 d_model, 
                 nhead=num_heads,
-                dim_feedforward=4 * d_model,
+                dim_feedforward = 4 * d_model,
                 activation='gelu',
                 batch_first=True,
-                norm_first=True,
-                dropout=0.0)
-            for _ in range(num_layers)])
+                norm_first=True, # pre-LN
+                dropout=0.0
+            )
+        for _ in range(num_layers)])
         self.ln_f = nn.LayerNorm(d_model)
         self.head = nn.Linear(d_model, vocab_size, bias=False)
 
@@ -25,15 +26,12 @@ class TinyGPT(nn.Module):
         B, T = idx.shape
         tok = self.token_emb(idx)
         pos = self.pos_emb(torch.arange(T, device=idx.device))
-        emb = tok + pos 
-        out = emb
+        emb = tok + pos
 
+        out = emb
         mask = nn.Transformer.generate_square_subsequent_mask(T, device=idx.device)
         for block in self.blocks:
             out = block(out, src_mask=mask)
-
         out = self.ln_f(out)
         out = self.head(out)
         return out
-
-
