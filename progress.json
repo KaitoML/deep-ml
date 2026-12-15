@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:34:09.822Z",
+  "generated_at": "2026-12-15T18:53:19.167Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -377,6 +377,19 @@
       "last_pushed_at": "2026-12-14T19:34:09.001Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:885": {
+      "kind": "problem",
+      "id": "885",
+      "title": "Build a Linear Regression Model with nn.Module",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/885",
+      "path": "problems/0885-build-a-linear-regression-model-with-nn-module",
+      "first_solved_at": "2026-12-15T18:53:18.317Z",
+      "last_pushed_at": "2026-12-15T18:53:18.317Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
