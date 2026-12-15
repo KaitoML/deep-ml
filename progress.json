@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:53:19.167Z",
+  "generated_at": "2026-12-15T19:16:48.286Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -390,6 +390,19 @@
       "last_pushed_at": "2026-12-15T18:53:18.317Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:918": {
+      "kind": "problem",
+      "id": "918",
+      "title": "Build a Tiny GPT",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/918",
+      "path": "problems/0918-build-a-tiny-gpt",
+      "first_solved_at": "2026-12-15T19:16:47.544Z",
+      "last_pushed_at": "2026-12-15T19:16:47.544Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
