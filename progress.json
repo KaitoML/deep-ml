@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:17:43.357Z",
+  "generated_at": "2026-12-16T06:19:12.529Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -438,6 +438,19 @@
       "last_pushed_at": "2026-12-16T06:17:42.631Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-12-16T06:19:11.630Z",
+      "last_pushed_at": "2026-12-16T06:19:11.630Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
