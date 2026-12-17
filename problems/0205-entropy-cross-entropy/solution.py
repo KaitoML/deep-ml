@@ -13,15 +13,16 @@ def entropy_and_cross_entropy(P: list[float], Q: list[float]) -> tuple[float, fl
     """
     # Your code here
     P = np.array(P) + 1e-12
-    Q = np.array(Q)
+    Q = np.array(Q) + 1e-12
 
     entropy = - np.sum(P * np.log(P))
+    cross_entropy = - np.sum(P * np.log(Q))
 
-    if all([q_i != 0 for q_i in Q]):
-        cross_entropy = - np.sum(P * np.log(Q))
-    else:
-        for i in range(len(P)):
-            if P[i] > 0 and Q[i] == 0:
-                cross_entropy = float('inf')
+    # if all([q_i != 0 for q_i in Q]):
+    #     cross_entropy = - np.sum(P * np.log(Q))
+    # else:
+    #     for i in range(len(P)):
+    #         if P[i] > 0 and Q[i] == 0:
+    #             cross_entropy = float('inf')
         
     return entropy, cross_entropy
