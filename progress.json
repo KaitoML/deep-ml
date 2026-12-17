@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:56:16.126Z",
+  "generated_at": "2026-12-17T20:00:51.753Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -555,6 +555,19 @@
       "last_pushed_at": "2026-12-17T19:56:14.554Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:292": {
+      "kind": "problem",
+      "id": "292",
+      "title": "Implement Gradient Clipping by Value",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/292",
+      "path": "problems/0292-implement-gradient-clipping-by-value",
+      "first_solved_at": "2026-12-17T20:00:51.011Z",
+      "last_pushed_at": "2026-12-17T20:00:51.011Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
