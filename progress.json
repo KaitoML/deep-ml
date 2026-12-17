@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:53:45.267Z",
+  "generated_at": "2026-12-17T19:29:02.275Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -529,6 +529,19 @@
       "last_pushed_at": "2026-12-17T07:53:44.610Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:169": {
+      "kind": "problem",
+      "id": "169",
+      "title": "Implement AdamW Optimizer Step",
+      "difficulty": "medium",
+      "category": "Optimization",
+      "url": "https://www.deep-ml.com/problems/169",
+      "path": "problems/0169-implement-adamw-optimizer-step",
+      "first_solved_at": "2026-12-17T19:29:00.998Z",
+      "last_pushed_at": "2026-12-17T19:29:00.998Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
