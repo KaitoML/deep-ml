@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:37:59.546Z",
+  "generated_at": "2026-12-27T07:05:39.960Z",
   "items": {
     "problem:94": {
       "kind": "problem",
@@ -744,6 +744,17 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-26T12:37:58.855Z",
       "last_pushed_at": "2026-12-26T12:37:58.855Z"
+    },
+    "math:30": {
+      "kind": "math",
+      "id": "30",
+      "title": "ML Workflow Basics",
+      "difficulty": "easy",
+      "category": "Supervised learning setup",
+      "url": "https://www.deep-ml.com/math-problems/30",
+      "path": "math/0030-ml-workflow-basics",
+      "first_solved_at": "2026-12-27T07:05:39.268Z",
+      "last_pushed_at": "2026-12-27T07:05:39.268Z"
     }
   }
 }
